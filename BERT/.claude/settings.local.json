@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(E:/Anaconda_envs/envs/nlp/python.exe \"f:/科研实习/NLP/BERT/test_tokenizer.py\")"
+    ]
+  }
+}
